@@ -1,0 +1,13 @@
+# Simulation generated files
+*.vcd
+*.vvp
+*.out
+
+# Compiled simulation executable
+mux4to1_sim
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
