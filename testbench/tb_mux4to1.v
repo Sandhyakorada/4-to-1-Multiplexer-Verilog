@@ -15,7 +15,7 @@ mux4to1 dut (
 
 initial begin
 
-    $dumpfile("mux4to1.vcd");
+    $dumpfile("simulation/mux4to1.vcd");
     $dumpvars(0, tb_mux4to1);
 
     for (i = 0; i < 16; i = i + 1) begin

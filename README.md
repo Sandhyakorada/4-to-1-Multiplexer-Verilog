@@ -86,7 +86,45 @@ waveform was analyzed using GTKWave.
 - Writing and executing Verilog testbenches.
 - Performing functional verification.
 - Generating and analyzing simulation waveforms.
+## 11. How to Run the Project
 
-## 11. Author
+### Prerequisites
+- Icarus Verilog
+- GTKWave
+- Visual Studio Code (optional)
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/Sandhyakorada/4-to-1-Multiplexer-Verilog.git
+```
+
+### Step 2: Navigate to the project folder
+
+```bash
+cd 4-to-1-Multiplexer-Verilog
+```
+
+### Step 3: Compile the Verilog files
+
+```bash
+iverilog -o simulation/mux4to1_sim src/mux4to1.v testbench/tb_mux4to1.v
+```
+
+### Step 4: Run the simulation
+
+```bash
+vvp simulation/mux4to1_sim
+```
+
+### Step 5: View the waveform
+
+```bash
+gtkwave simulation/mux4to1.vcd
+```
+
+The GTKWave application displays the input signals, select lines and output waveform.
+
+## 12. Author
 
 Developed as part of a hands-on RTL design and verification learning project.
