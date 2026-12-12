@@ -65,11 +65,12 @@ The output is checked against the expected selected input using a conditional co
 
 ## 8. Waveform Analysis
 
-The design was simulated using Icarus Verilog, and the generated VCD file was analyzed using GTKWave.
+The design was simulated using Icarus Verilog, and the generated
+waveform was analyzed using GTKWave.
 
-The waveform demonstrates the relationship between the data inputs, select lines and output.
+### Simulation Waveform
 
-![4:1 MUX Simulation Waveform](mux4to1_waveform.png.png)
+![4:1 MUX Simulation Waveform](waveforms/mux4to1_waveform.png)
 
 ## 9. Tools Used
 
