@@ -70,6 +70,9 @@ The design was simulated using Icarus Verilog, and the generated VCD file was an
 The waveform demonstrates the relationship between the data inputs, select lines and output.
 
 ![4:1 MUX Simulation Waveform](mux4to1_waveform.png)
+### Simulation Waveform
+
+![GTKWave Simulation](mux4to1_waveform.png.png)
 
 ## 9. Tools Used
 
